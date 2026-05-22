@@ -1,0 +1,6 @@
+{
+  "name": "مهندسين ذي قار 750",
+  "description": "تطبيق متكامل لتسجيل ومتابعة حضور مهندسي ذي قار ببصمة الوجه مع المزامنة السحابية وتوليد التقارير.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

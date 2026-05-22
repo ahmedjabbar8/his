@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Central golden badge of engineering syndicate -->
+    <path
+        android:pathData="M54,20
+                         C35.2,20 20,35.2 20,54
+                         C20,72.8 35.2,88 54,88
+                         C72.8,88 88,72.8 88,54
+                         C88,35.2 72.8,20 54,20 Z"
+        android:strokeWidth="3"
+        android:strokeColor="#FFD54F"
+        android:fillColor="#0D47A1" />
+
+    <!-- Beautiful inner technology cog representation -->
+    <path
+        android:pathData="M54,34 L54,40 M54,68 L54,74 M34,54 L40,54 M68,54 L74,54 
+                         M40,40 L44,44 M68,68 L64,64 M40,68 L44,64 M68,40 L64,44"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFB300" />
+
+    <!-- Safe biometric scanning target box representation -->
+    <path
+        android:pathData="M28,28 L28,38 M28,28 L38,28
+                         M80,28 L80,38 M80,28 L70,28
+                         M28,80 L28,70 M28,80 L38,80
+                         M80,80 L80,70 M80,80 L70,80"
+        android:strokeWidth="2.5"
+        android:strokeColor="#00E676"
+        android:strokeLineCap="round" />
+
+    <!-- A central biometric focal scanning dot -->
+    <path
+        android:pathData="M54,54 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"
+        android:fillColor="#00E676" />
+        
+</vector>
